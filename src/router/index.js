@@ -14,6 +14,10 @@ const router = createRouter({
       component: Inicio,
     },
     {
+      path: '/contenidos',
+      redirect: { name: 'inicio', hash: '#contenidos' },
+    },
+    {
       path: '/introduccion',
       name: 'introduccion',
       component: () =>
