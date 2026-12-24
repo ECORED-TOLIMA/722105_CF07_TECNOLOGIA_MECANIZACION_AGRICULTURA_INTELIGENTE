@@ -86,7 +86,7 @@
     #t_1_2.titulo-segundo.color-acento-contenido
       h2 1.2 Tipos, clasificación y nivel de tecnología
 
-    p.mt-4 Las máquinas agrícolas se clasifican según su función en las siguientes categorias:
+    p.mt-4 Las máquinas agrícolas se clasifican según su función, teniendo:  
 
     .row.bg-banda-1.mt-4
       .col-12
@@ -121,12 +121,12 @@
               | De ruedas o de orugas.
             li
               img.lista-ul__vineta-img(src="@/assets/curso/temas/t1/vineta.svg")
-              b Por su tracción
+              b Su tracción
               br
               | De dos ruedas motrices o de doble tracción.
             li.mb-0
               img.lista-ul__vineta-img(src="@/assets/curso/temas/t1/vineta.svg")
-              b Por su potencia y por su uso
+              b Su potencia y su uso
               br
               | Remolque, tolva autodescargable, cargador frontal.
       .col-lg-5
@@ -182,7 +182,7 @@
               p Se suministra mediante el sistema eléctrico del tractor para alimentar monitores, sensores, controladores y dosificadores eléctricos. Facilita la supervisión y el control de funciones del implemento. Su utilización requiere comprobar la tensión de alimentación, la capacidad del circuito y el estado de los conectores.
               p.mb-0
                 b - Cómo se entrega:
-                |  tomas de corriente de 12 v.
+                |  tomas de corriente de 12 V.
               p.mb-0
                 b - Ejemplo de implemento:
                 |  monitores, dosificadores eléctricos.
@@ -390,7 +390,7 @@ export default {
         icono: '@/assets/curso/temas/t1/h2.svg',
         iconoOver: '@/assets/curso/temas/t1/h2-over.svg',
         titulo: 'Tracción liviana',
-        recomendacion: 'marcha más alta y acelerador reducid.',
+        recomendacion: 'marcha más alta y acelerador reducido.',
         precaucion: 'evitar humo negro y esfuerzo del motor.',
       },
       {
@@ -398,7 +398,7 @@ export default {
         iconoOver: '@/assets/curso/temas/t1/h3-over.svg',
         titulo: 'Con toma de fuerza',
         recomendacion: 'revoluciones que den 540 o 1.000 rpm en la TDF.',
-        precaucion: 'no exceder la velocidad normalizada',
+        precaucion: 'no exceder la velocidad normalizada.',
       },
       {
         icono: '@/assets/curso/temas/t1/h4.svg',

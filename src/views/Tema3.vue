@@ -206,7 +206,7 @@
                 td Ruedas de igual diámetro; puede incorporar dirección articulada o ruedas directrices.
                 td Labores en espacios reducidos y terrenos inclinados, según la configuración del modelo.
               tr
-                td Porta-herramientas.
+                td Portaherramientas.
                 td Plataforma autopropulsada que admite diferentes implementos.
                 td Aplicación de productos, corte de vegetación y transporte, según sus accesorios y capacidades.
               tr
