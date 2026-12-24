@@ -126,7 +126,7 @@
               | De dos ruedas motrices o de doble tracción.
             li.mb-0
               img.lista-ul__vineta-img(src="@/assets/curso/temas/t1/vineta.svg")
-              b Su potencia y su uso
+              b Su potencia y por su uso 
               br
               | Remolque, tolva autodescargable, cargador frontal.
       .col-lg-5
